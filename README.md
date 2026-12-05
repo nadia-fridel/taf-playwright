@@ -28,7 +28,7 @@ business/
 core/
   BasePage.js
 data/
-  checkoutData.json
+  checkoutData.js
   productData.js
   userData.js
 service/
