@@ -24,6 +24,8 @@ api-tests/
 │   ├── apiConfig.js
 │   ├── authConfig.js
 │   └── bookingData.js
+├── helpers/
+│   └── bookingTestHelper.js
 ├── schemas/
 │   ├── authSchemas.js
 │   └── bookingSchemas.js
@@ -44,6 +46,7 @@ The framework follows a layered architecture to separate responsibilities:
 
 - **Clients:** Configure and centralize HTTP communication.
 - **Configuration:** Store API settings, authentication configuration, and test data.
+- **Helpers:** Provide reusable test setup operations.
 - **Services:** Encapsulate API endpoint operations.
 - **Schemas:** Define expected response structures using Joi.
 - **Tests:** Contain API test scenarios and validate expected behavior.
@@ -70,7 +73,7 @@ The tests include validations for:
 - Response time.
 - Response body.
 - Response schemas using Joi.
-- Basic Authentication for update and delete operations.
+- Basic Authentication for PUT, PATCH, and DELETE operations.
 
 ## Installation
 
