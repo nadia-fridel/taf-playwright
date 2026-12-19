@@ -5,3 +5,5 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 /service/.auth/
+/playwright-report-ui/
+/api-tests/playwright-report-api/

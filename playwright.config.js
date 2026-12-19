@@ -5,7 +5,10 @@
     forbidOnly: !!process.env.CI,
     retries: 0,
     workers: 2,
-    reporter: 'html',
+    reporter: [
+        ['list'],
+        ['html', { outputFolder: 'playwright-report-ui', open: 'never' }]
+    ],
 
     use: {
         baseURL: 'https://practicesoftwaretesting.com',

@@ -12,7 +12,8 @@ The framework automates four functional scenarios using a layered architecture, 
 - Playwright Test
 - Google Chrome (Chromium-based)
 - Playwright Expect
-- HTML Reporter
+- Playwright List Reporter
+- Playwright HTML Reporter
 
 ## Project Structure
 
@@ -85,7 +86,8 @@ Authentication state files are excluded from version control.
 - Headless execution
 - 2 parallel workers
 - Fully parallel execution
-- HTML reporting
+- List reporter for console test results
+- HTML reporter for detailed test reports
 
 ## Running Tests (PowerShell)
 
@@ -112,7 +114,7 @@ Replace the test filename to execute another scenario.
 View the HTML report:
 
 ```powershell
-npx.cmd playwright show-report
+npx.cmd playwright show-report playwright-report-ui
 ```
 
 ## Test Execution Results

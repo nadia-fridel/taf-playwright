@@ -112,3 +112,21 @@ The framework uses the public demo credentials provided by Restful Booker, confi
 The credentials can be overridden using the `API_USERNAME` and `API_PASSWORD` environment variables.
 
 No personal credentials are stored in the repository.
+
+
+## Test Reporting
+
+The API test suite uses two Playwright reporters:
+
+- **List Reporter:** Displays individual test results and execution summary in the console.
+- **HTML Reporter:** Generates a detailed HTML report.
+
+The HTML report is generated in `api-tests/playwright-report-api/`.
+
+To open the report:
+
+```powershell
+npx.cmd playwright show-report api-tests/playwright-report-api
+```
+
+Generated reports and test result files are excluded from version control through `.gitignore`.
